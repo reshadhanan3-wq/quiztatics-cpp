@@ -12,9 +12,9 @@ int main(){
     int score=0;
    int live;
     int highscore[5]={0,0,0,0,0,};
-    char again='y';
+    char next='y';
     cout<<"Welcome to quizstatic\n";
-    while (again == 'y' || again == 'Y') {
+    while ( next == 'y' || next == 'Y') {
       live=3;
       score=0;
     cout<<"please select a mode from (1-7):\n";
@@ -65,8 +65,8 @@ int main(){
         } 
         cout<<"Easy mode high score is"<<highscore[0]<<endl;
      }
-   cout<<"would you like to go again\n";
-   cin>>again;
+   cout<<"would you like to move to the next step\n";
+   cin>>next;
      }  
      else if(choice==2){
         cout<<"\nyou have selected midum mode\n Welcome to medium mode\n";
@@ -115,8 +115,8 @@ int main(){
            cout<<"Medium mode highscore is:"<<highscore[1]<<endl;
            
         }
-         cout<<"would you like to go again\n";
-   cin>>again;
+         cout<<"would you like to move to the next step?(y/n)\n";
+   cin>>next;
     } 
 }  
 return 0;
